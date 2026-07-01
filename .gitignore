@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+build/
+out/
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Local Claude / MCP state
+.claude/settings.local.json
+.claude/local/
+.claude/cache/
+.mcp.json
+
+# Test and browser artifacts
+.playwright-cli/
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp

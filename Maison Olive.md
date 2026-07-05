@@ -1,8 +1,8 @@
-# UI Contract — Maison Olive
+# UI Contract — La Maison des Olives
 
 ## Project
 
-Maison Olive is a small Mediterranean restaurant website for a local restaurant in Nice, France.
+La Maison des Olives is a small Mediterranean restaurant website for a local restaurant in Nice, France.
 
 ## Goal
 

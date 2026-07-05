@@ -25,7 +25,13 @@
   - JS: header scroll, mobile overlay menu, menu tabs, gallery hover dim, form validation + success state, scroll reveal.
   - No console errors. Verified in Playwright.
 
+## 2026-07-05 — Logo Redesign
+
+- Redesigned SVG logo mark to a stylized olive tree.
+- Updated brand name in the logo to "La Maison des Olives" (splitting into "LA MAISON" and "des Olives" to maintain the elegant display typography).
+- Replaced the logo layout across all instances in the prototype: main desktop header, mobile navigation overlay, and footer.
+- Updated documentation in `DESIGN.md` and `Maison Olive.md` to reflect the name change.
+
 ## Next
 
-- Owner review and approval before commit.
 - Consider porting to Next.js + Tailwind if approved.
